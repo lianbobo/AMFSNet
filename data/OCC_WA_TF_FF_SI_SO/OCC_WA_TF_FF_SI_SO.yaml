@@ -1,0 +1,14 @@
+equation: regularized_scheme_2
+pbe_model: nonlinear
+phi_units: kb_T_qe
+domain_properties:
+  molecule: sphere_+1_D
+  epsilon_1: 2
+  epsilon_2: 80
+  kappa: 0.125
+  T: 300
+mesh_properties:
+  density_mol: 40
+  mesh_generator: msms
+pqr_file: OCC_WA_TF_FF_SI_SO.pqr
+off_file: OCC_WA_TF_FF_SI_SO.off

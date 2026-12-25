@@ -1,0 +1,14 @@
+equation: regularized_scheme_2
+pbe_model: nonlinear
+phi_units: kb_T_qe
+domain_properties:
+  molecule: 1V4Z
+  epsilon_1: 2
+  epsilon_2: 80
+  kappa: 0.125
+  T: 300
+mesh_properties:
+  density_mol: 12.0
+  mesh_generator: nanoshaper
+pqr_file: 1V4Z_d12.pqr
+off_file: 1V4Z_d12.off

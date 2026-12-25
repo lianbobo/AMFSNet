@@ -1,0 +1,14 @@
+equation: regularized_scheme_2
+pbe_model: nonlinear
+phi_units: kb_T_qe
+domain_properties:
+  molecule: adp
+  epsilon_1: 2
+  epsilon_2: 80
+  kappa: 0.125
+  T: 300
+mesh_properties:
+  density_mol: 36
+  mesh_generator: nanoshaper
+pqr_file: ADP_d_36.0.pqr
+off_file: ADP_d_36.0.off
