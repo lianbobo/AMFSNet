@@ -1,0 +1,14 @@
+# Python 3.11, CUDA 12.x. Install the CUDA build of torch first (see README).
+torch==2.7.1
+cupy-cuda12x==13.3.0
+numpy==1.26.4
+scipy==1.15.3
+numba==0.64.0
+trimesh==4.4.9
+ncollpyde==0.19.0
+pyvista==0.44.2
+vtk==9.3.1
+PyYAML==6.0.1
+psutil==7.2.2
+threadpoolctl==3.5.0
+filelock==3.29.0
