@@ -1,0 +1,123 @@
+{
+  "molecule": "adp",
+  "seed": 2026,
+  "phi_units": "kb_T_qe",
+  "nonlinear": {
+    "Iu": {
+      "count": 11498,
+      "rms": 0.31362856346283374,
+      "max_abs": 1.4750227475279871,
+      "relative_l2": 0.0016472560451682532
+    },
+    "Id": {
+      "count": 11498,
+      "rms": 0.4088249194097483,
+      "max_abs": 2.033134481038612,
+      "relative_l2": 0.00346256125752466
+    },
+    "Id_over_epsilon_s": {
+      "count": 11498,
+      "rms": 0.005110311492621853,
+      "max_abs": 0.02541418101298265,
+      "relative_l2": 0.0034625612575246603
+    },
+    "R2": {
+      "count": 20000,
+      "rms": 0.0004429514723206478,
+      "max_abs": 0.008887590809564694,
+      "relative_l2": 0.004966822825603638
+    },
+    "R2_surface": {
+      "count": 11498,
+      "rms": 0.002314085598536216,
+      "max_abs": 0.02026049192174595,
+      "relative_l2": 0.004362793774394871
+    },
+    "D2": {
+      "count": 10000,
+      "rms": 2.3885065624075313e-08,
+      "max_abs": 4.7166354062364024e-07,
+      "relative_l2": 6.5799393894769235e-06
+    },
+    "R1": {
+      "rms": 0.0,
+      "max_abs": 0.0,
+      "relative_l2": null,
+      "analytically_satisfied": true
+    },
+    "max_abs_exterior_potential_kbt": 5.567107090898572,
+    "R2_near": {
+      "count": 2281,
+      "rms": 0.0012334154587874092,
+      "max_abs": 0.008887590809564694,
+      "relative_l2": 0.004936709004201963
+    },
+    "R2_bulk": {
+      "count": 17719,
+      "rms": 0.00016007003670983583,
+      "max_abs": 0.005647817346635137,
+      "relative_l2": 0.005216782270008076
+    },
+    "grid_D2": {
+      "count": 60000,
+      "rms": 2.302265095646992e-08,
+      "mse": 5.300424570634452e-16,
+      "max_abs": 4.772386347010049e-07,
+      "l2": 5.639374736955039e-06,
+      "rhs_l2": 0.8816760974128707,
+      "relative_l2": 6.396197825372413e-06,
+      "mae": 8.176835329829453e-09
+    },
+    "grid_R2": {
+      "count": 100000,
+      "rms": 5.40785438354442e-05,
+      "mse": 2.9244889033620596e-09,
+      "max_abs": 0.00958859985660851,
+      "l2": 0.017101137106526162,
+      "rhs_l2": 2.4296957275881934,
+      "relative_l2": 0.0070383862935386515,
+      "mae": 1.9312349679250275e-06
+    }
+  },
+  "polar_solvation_energy": {
+    "kcal_mol": -259.61847209567713,
+    "ionic_kcal_mol": 0.27645490650160287,
+    "ionic_quadrature_se_kcal_mol": 0.050794561444584864,
+    "box_half_width_A": 35.2,
+    "samples_per_scramble": 8192,
+    "scrambles": 4,
+    "shared_off_kcal_mol": -259.57821132409276,
+    "apbs_kcal_mol": -259.57821132409276,
+    "abs_error_kcal_mol": 0.04026077158437147,
+    "shared_off_relative_difference": 0.00015510073583989854,
+    "relative_error": 0.00015510073583989854
+  },
+  "timing": {
+    "linear_predictor_seconds": 874.7556400279282,
+    "nonlinear_correction_seconds": 319.02528975496534,
+    "cumulative_solve_seconds": 1193.7809297828935,
+    "test_seconds": 304.0371100240154
+  },
+  "final_basis_counts": {
+    "laplace": 6197,
+    "yukawa": 6723,
+    "gaussian": 2948,
+    "outer_yukawa": 1176
+  },
+  "optimization": {
+    "selected_stage": "global_refit",
+    "global_refit_selected": true,
+    "joint_sweeps": 12,
+    "picard_steps": 30,
+    "picard_accepted": 30,
+    "picard_seconds": 9.770029795006849,
+    "max_block_columns": 3524,
+    "min_lm_batch": 851,
+    "coefficient_batch": 448,
+    "coefficient_count": 9548,
+    "cholesky_device": "cuda",
+    "lm_peak_reserved_GiB": 0.82421875,
+    "nonlinear_peak_reserved_GiB": 1.3984375,
+    "predictor_reused": true
+  }
+}
